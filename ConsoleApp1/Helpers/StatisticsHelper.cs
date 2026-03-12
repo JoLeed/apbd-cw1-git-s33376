@@ -6,7 +6,8 @@ using System.Threading.Tasks;
 
 namespace ConsoleApp1.Helpers
 {
-    internal class StatisticsHelper
+    public static class StatisticsHelper
     {
+        public static int GetCharsCount(this string text, char countedChar) => text.Count(c => c == countedChar);
     }
 }
