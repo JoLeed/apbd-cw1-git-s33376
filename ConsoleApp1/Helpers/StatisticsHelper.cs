@@ -13,5 +13,6 @@ namespace ConsoleApp1.Helpers
 
         public static double CalculateAverage(int[] values) => values.Average();
         public static int CalculateMax(int[] values) => values.Max();
+        public static int CalculateMin(int[] values) => values.Min();
     }
 }
