@@ -7,7 +7,8 @@ Console.WriteLine("Ilość znakow: " + input.GetCharsCount(countedChar));
 
 
 Console.WriteLine("Średnia z liczb 1,2,3,4,5: " + StatisticsHelper.CalculateAverage([1,2,3,4,5]));
-Console.ReadKey();
 
+Console.WriteLine("Min z liczb 1,2,3,4,5: " + StatisticsHelper.CalculateMin([1, 2, 3, 4, 5]));
+Console.ReadKey();
 
 // Hello there
