@@ -1,0 +1,1 @@
+﻿Merge nie został wykonany z fast forward bo historia branchów się rozeszła (normalnie fast forward przesunąłby wskaźnik na najnowszego commita z mergeowanego brancha ale tutaj do main został dodany commit którego nie było przy otwieraniu brancha pobocznego - trzeba było zrobić merge commita żeby dodać najnowsze zmiany z nowego brancha)
