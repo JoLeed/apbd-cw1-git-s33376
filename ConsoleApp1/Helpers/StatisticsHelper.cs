@@ -9,5 +9,6 @@ namespace ConsoleApp1.Helpers
     public static class StatisticsHelper
     {
         public static int GetCharsCount(this string text, char countedChar) => text.Count(c => c == countedChar);
+        public static bool StartsWithUppercase(this string text, char countedChar) => char.IsUpper(text[0]);
     }
 }
