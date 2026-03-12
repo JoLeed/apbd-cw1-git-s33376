@@ -12,5 +12,6 @@ namespace ConsoleApp1.Helpers
         public static bool StartsWithUppercase(this string text, char countedChar) => char.IsUpper(text[0]);
 
         public static double CalculateAverage(int[] values) => values.Average();
+        public static int CalculateMax(int[] values) => values.Max();
     }
 }
